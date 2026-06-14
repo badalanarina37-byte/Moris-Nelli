@@ -1,0 +1,95 @@
+﻿
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Морис ♡ Нелли</title>
+    <style>
+        body { margin: 0; font-family: 'Georgia', serif; text-align: center; color: #4a4a4a; }
+        
+        #welcome-screen {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url('pearl.jpg');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            z-index: 1000;
+        }
+        
+        button { 
+            padding: 20px 40px; font-size: 22px; cursor: pointer; 
+            background: #e6dccf; border: 1px solid #d2c4b5; 
+            border-radius: 50px; color: #5a4f44;
+        }
+        
+        #main-content { display: none; padding: 20px; background-image: url('pearl.jpg'); background-attachment: fixed; min-height: 100vh; }
+        
+        /* Сделали фон блока более прозрачным */
+        .container { 
+            max-width: 600px; margin: 0 auto; 
+            background: rgba(255, 255, 255, 0.5); 
+            padding: 20px; border-radius: 15px; 
+            backdrop-filter: blur(5px); /* Легкое размытие для красоты */
+        }
+        
+        /* Фотографии теперь на всю ширину блока */
+        img { width: 100%; display: block; margin: 15px 0; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <div id="welcome-screen">
+        <h1 style="background: rgba(255,255,255,0.3); padding: 10px;">Морис ♡ Нелли</h1>
+        <button onclick="startInvitation()">Открыть приглашение</button>
+    </div>
+
+    <div id="main-content">
+        <div class="container">
+            <section>
+                <h1>Морис ♡ Нелли</h1>
+                <p>23 августа 2026 год</p>
+                <p><em>«Место для счастья — здесь, время для счастья — сейчас»</em></p>
+            </section>
+
+            <section>
+                <h2>Дорогие друзья и родные!</h2>
+                <p>Мы рады сообщить вам, что мы женимся!</p>
+            </section>
+
+            <section>
+                <h2>Моменты любви</h2>
+                <img src="foto1.png" alt="Фото 1">
+                <img src="foto2.png" alt="Фото 2">
+                <img src="foto3.png" alt="Фото 3">
+            </section>
+
+            <section style="margin: 20px 0;">
+                <h3>Торжество состоится</h3>
+                <p>23 августа 2026 года<br>Банкетный зал "Удача"<br>г. Буденновск, Тополиный переулок, 9 Б</p>
+            </section>
+
+            <section>
+                <h2>Дресс-код</h2>
+                <p>Мы будем рады любому вашему образу.</p>
+            </section>
+
+            <section style="margin-top: 30px;">
+                <p><strong>С уважением,<br>Морис и Нелли</strong></p>
+            </section>
+        </div>
+    </div>
+
+    <audio id="myAudio" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function startInvitation() {
+            document.getElementById('welcome-screen').style.display = 'none';
+            document.getElementById('main-content').style.display = 'block';
+            document.getElementById('myAudio').play();
+        }
+    </script>
+</body>
+</html>
+
